@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OKTA STORE | Solusi Top Up Game Tercepat & Termurah</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        
+        /* Gaya Grid & Card ala Bangjeff */
+        .bj-input { background-color: #111827; border: 1px solid #1f2937; color: #ffffff; transition: all 0.2s; }
+        .bj-input:focus { border-color: #f59e0b; box-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2); }
+        
+        .bj-card { background-color: #111827; border: 1px solid #1f2937; transition: all 0.2s ease-in-out; }
+        .bj-card:hover { border-color: #f59e0b; transform: translateY(-2px); }
+        .bj-card.active { border-color: #f59e0b; background-color: rgba(245, 158, 11, 0.05); position: relative; }
+        .bj-card.active::after {
+            content: "\f058"; font-family: "Font Awesome 5 Free"; font-weight: 900;
+            position: absolute; top: 8px; right: 8px; color: #f59e0b; font-size: 14px;
+        }
+
+        .bj-step-num { background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%); }
+    </style>
+</head>
+<body class="bg-[#0b0f19] text-slate-200 min-h-screen">
+
+    <div class="relative w-full h-64 md:h-80 bg-[#111827] overflow-hidden">
+        <img src="banner01.png" 
+             alt="Hero Nolan MLBB" 
+             class="absolute inset-0 w-full h-full object-cover md:object-top opacity-60"
+             onerror="this.src='https://api.dicebear.com/7.x/identicon/svg?seed=nolan';">
+        <div class="absolute inset-0 bg-gradient-to-t from-[#0b0f19] via-[#0b0f19]/40 to-transparent"></div>
+        <div class="absolute inset-0 flex flex-col justify-end p-6 max-w-6xl mx-auto w-full">
+            <span class="text-xs font-bold text-amber-500 uppercase tracking-widest mb-1">Mobile Legends: Bang Bang</span>
+            <h1 class="text-3xl md:text-5xl font-black text-white tracking-tighter">NOLAN<span class="text-amber-500">: COSMIC WAYFINDER</span></h1>
+        </div>
+    </div>
+
+    <nav class="bg-[#0f172a] border-b border-slate-800 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-3.5 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2">
+                <div class="p-2 bg-amber-500 rounded-xl text-slate-950 font-black tracking-tighter">
+                    <i class="fa-solid fa-bolt text-lg"></i>
+                </div>
+                <span class="text-xl font-extrabold text-white tracking-tight">OKTA<span class="text-amber-500">STORE</span></span>
+            </a>
+            <div class="flex items-center gap-4 text-xs font-bold uppercase tracking-wider text-slate-400">
+                <a href="#order-form" class="hover:text-white transition">ID Game</a>
+                <a href="#nominal-section" class="hover:text-white transition">Nominal</a>
+                <a href="#payment-section" class="hover:text-white transition">Metode</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="max-w-6xl mx-auto px-4 pt-6">
+        <div class="bg-gradient-to-r from-amber-600/20 to-slate-900 border border-amber-500/20 rounded-2xl p-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-4">
+                <div class="w-16 h-16 bg-slate-800 rounded-xl flex items-center justify-center border border-slate-700 shadow-inner shrink-0">
+                    <i class="fa-solid fa-gamepad text-3xl text-amber-500"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-extrabold text-white">Mobile Legends: Bang Bang</h1>
+                    <p class="text-xs text-slate-400 mt-0.5">Konfirmasi instan otomatis 24 Jam • Agen Resmi Terverifikasi</p>
+                </div>
+            </div>
+            <div class="flex gap-2 text-[11px] font-bold">
+                <span class="bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2.5 py-1 rounded-lg"><i class="fa-solid fa-circle text-[6px] mr-1.5 align-middle animate-pulse"></i>Sistem Online</span>
+                <span class="bg-blue-500/10 text-blue-400 border border-blue-500/20 px-2.5 py-1 rounded-lg"><i class="fa-solid fa-bolt mr-1"></i>Proses 1 Detik</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="order-form" class="max-w-6xl mx-auto px-4 py-6 grid grid-cols-1 lg:grid-cols-3 gap-6 items-start">
+        
+        <div class="lg:col-span-2 space-y-6">
+            
+            <div class="bg-[#0f172a] border border-slate-800 rounded-2xl p-5 shadow-sm">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="bj-step-num text-slate-950 font-extrabold w-7 h-7 text-sm rounded-lg flex items-center justify-center">1</div>
+                    <h2 class="text-base font-bold text-white tracking-tight">Masukkan Data Akun</h2>
+                </div>
+                <div class="grid grid-cols-3 gap-3">
+                    <div class="col-span-2">
+                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">User ID</label>
+                        <input type="number" id="user-id" placeholder="Contoh: 12345678" class="w-full bj-input rounded-xl p-3 text-sm font-semibold outline-none">
+                    </div>
+                    <div>
+                        <label class="block text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-1.5">Zone ID</label>
+                        <input type="number" id="zone-id" placeholder="(1234)" class="w-full bj-input rounded-xl p-3 text-sm font-semibold outline-none text-center">
+                    </div>
+                </div>
+                <p class="text-[11px] text-slate-500 mt-2.5"><i class="fa-solid fa-info-circle mr-1"></i>Gabungkan User ID dan Zone ID Anda tanpa spasi atau tanda baca tambahan.</p>
+            </div>
+
+            <div id="nominal-section" class="bg-[#0f172a] border border-slate-800 rounded-2xl p-5 shadow-sm">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="bj-step-num text-slate-950 font-extrabold w-7 h-7 text-sm rounded-lg flex items-center justify-center">2</div>
+                    <h2 class="text-base font-bold text-white tracking-tight">Pilih Nominal Diamond</h2>
+                </div>
+                
+                <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
+                    <div onclick="selectProduct(this, '3 Diamond (2 Bonus)', 1500)" class="bj-card rounded-xl p-3.5 cursor-pointer flex flex-col justify-between">
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs font-bold text-slate-300 tracking-tight">3 Diamonds</span>
+                            <i class="fa-solid fa-gem text-cyan-400 text-xs mt-0.5"></i>
+                        </div>
+                        <span class="text-xs font-extrabold text-amber-500 mt-3 block">Rp 1.500</span>
+                    </div>
+                    <div onclick="selectProduct(this, '86 Diamond (77+9)', 20500)" class="bj-card rounded-xl p-3.5 cursor-pointer flex flex-col justify-between">
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs font-bold text-slate-300 tracking-tight">86 Diamonds</span>
+                            <i class="fa-solid fa-gem text-cyan-400 text-xs mt-0.5"></i>
+                        </div>
+                        <span class="text-xs font-extrabold text-amber-500 mt-3 block">Rp 20.500</span>
+                    </div>
+                    <div onclick="selectProduct(this, '172 Diamond (154+18)', 41000)" class="bj-card rounded-xl p-3.5 cursor-pointer flex flex-col justify-between">
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs font-bold text-slate-300 tracking-tight">172 Diamonds</span>
+                            <i class="fa-solid fa-gem text-cyan-400 text-xs mt-0.5"></i>
+                        </div>
+                        <span class="text-xs font-extrabold text-amber-500 mt-3 block">Rp 41.000</span>
+                    </div>
+                    <div onclick="selectProduct(this, '257 Diamond (231+26)', 61500)" class="bj-card rounded-xl p-3.5 cursor-pointer flex flex-col justify-between">
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs font-bold text-slate-300 tracking-tight">257 Diamonds</span>
+                            <i class="fa-solid fa-gem text-cyan-400 text-xs mt-0.5"></i>
+                        </div>
+                        <span class="text-xs font-extrabold text-amber-500 mt-3 block">Rp 61.500</span>
+                    </div>
+                    <div onclick="selectProduct(this, '706 Diamond (625+81)', 163000)" class="bj-card rounded-xl p-3.5 cursor-pointer flex flex-col justify-between">
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs font-bold text-slate-300 tracking-tight">706 Diamonds</span>
+                            <i class="fa-solid fa-gem text-cyan-400 text-xs mt-0.5"></i>
+                        </div>
+                        <span class="text-xs font-extrabold text-amber-500 mt-3 block">Rp 163.000</span>
+                    </div>
+                    <div onclick="selectProduct(this, '1412 Diamond (1250+162)', 324000)" class="bj-card rounded-xl p-3.5 cursor-pointer flex flex-col justify-between">
+                        <div class="flex justify-between items-start">
+                            <span class="text-xs font-bold text-slate-300 tracking-tight">1412 Diamonds</span>
+                            <i class="fa-solid fa-gem text-cyan-400 text-xs mt-0.5"></i>
+                        </div>
+                        <span class="text-xs font-extrabold text-amber-500 mt-3 block">Rp 324.000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div id="payment-section" class="bg-[#0f172a] border border-slate-800 rounded-2xl p-5 shadow-sm">
+                <div class="flex items-center gap-3 mb-4">
+                    <div class="bj-step-num text-slate-950 font-extrabold w-7 h-7 text-sm rounded-lg flex items-center justify-center">3</div>
+                    <h2 class="text-base font-bold text-white tracking-tight">Pilih Metode Pembayaran</h2>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div onclick="selectPayment(this, 'QRIS Instant')" class="bj-card rounded-xl p-3.5 cursor-pointer flex justify-between items-center">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 bg-slate-800 border border-slate-700 rounded-lg flex items-center justify-center text-amber-500">
+                                <i class="fa-solid fa-qrcode text-base"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-200">QRIS E-Wallet (Otomatis)</span>
+                        </div>
+                    </div>
+                    <div onclick="selectPayment(this, 'Transfer BCA')" class="bj-card rounded-xl p-3.5 cursor-pointer flex justify-between items-center">
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 bg-slate-800 border border-slate-700 rounded-lg flex items-center justify-center text-amber-500">
+                                <i class="fa-solid fa-university text-base"></i>
+                            </div>
+                            <span class="text-xs font-bold text-slate-200">Transfer Manual Bank BCA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="space-y-6 lg:sticky lg:top-20">
+            <div class="bg-[#0f172a] border border-slate-800 rounded-2xl p-5 shadow-sm">
+                <h3 class="text-sm font-bold text-white tracking-tight mb-4 uppercase border-b border-slate-800 pb-3">Konfirmasi Transaksi</h3>
+                <div class="text-xs space-y-3 text-slate-400">
+                    <div class="flex justify-between items-center">
+                        <span>Layanan Game:</span>
+                        <span class="font-bold text-white">MLBB Instan</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span>Item Dipilih:</span>
+                        <span id="summary-item" class="font-bold text-white">-</span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span>Metode Bayar:</span>
+                        <span id="summary-method" class="font-bold text-white">-</span>
+                    </div>
+                    <div class="flex justify-between items-end border-t border-slate-800 pt-3.5 mt-3">
+                        <span class="font-bold text-slate-300">Total Pembayaran:</span>
+                        <span id="summary-total" class="font-extrabold text-amber-500 text-2xl tracking-tight leading-none">Rp 0</span>
+                    </div>
+                </div>
+                <button onclick="processCheckout()" class="w-full mt-5 bg-amber-500 hover:bg-amber-600 text-slate-950 font-extrabold py-3.5 rounded-xl text-sm transition shadow-lg shadow-amber-500/10 flex items-center justify-center gap-2 uppercase tracking-wide">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> Beli Sekarang
+                </button>
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="bg-[#0f172a] border-t border-slate-800 text-center py-6 text-[11px] text-slate-500 mt-16">
+        <p class="font-bold text-slate-400 mb-1">OKTA STORE &copy; 2026</p>
+        <p>Seluruh data transaksi aman dan diproses otomatis menggunakan integrasi WhatsApp.</p>
+    </footer>
+
+    <script>
+        const WHATSAPP_ADMIN = "628123456789"; 
+
+        let selectedItem = "";
+        let selectedPrice = 0;
+        let selectedMethod = "";
+
+        function selectProduct(element, name, price) {
+            document.querySelectorAll('#nominal-section .bj-card').forEach(card => card.classList.remove('active'));
+            element.classList.add('active');
+            
+            selectedItem = name;
+            selectedPrice = price;
+            
+            document.getElementById('summary-item').innerText = name;
+            document.getElementById('summary-total').innerText = "Rp " + price.toLocaleString('id-ID');
+        }
+
+        function selectPayment(element, method) {
+            document.querySelectorAll('#payment-section .bj-card').forEach(card => card.classList.remove('active'));
+            element.classList.add('active');
+            
+            selectedMethod = method;
+            document.getElementById('summary-method').innerText = method;
+        }
+
+        function processCheckout() {
+            const userId = document.getElementById('user-id').value;
+            const zoneId = document.getElementById('zone-id').value;
+
+            if (!userId || !zoneId) { alert("Harap masukkan User ID dan Zone ID MLBB Anda!"); return; }
+            if (!selectedItem) { alert("Harap tentukan nominal Diamond!"); return; }
+            if (!selectedMethod) { alert("Harap tentukan pilihan metode transfer pembayaran!"); return; }
+
+            const message = `Halo OKTA STORE, saya ingin melakukan Pembelian Game.%0A%0A` +
+                            `*ID Player:* ${userId} (${zoneId})%0A` +
+                            `*Paket:* ${selectedItem}%0A` +
+                            `*Metode:* ${selectedMethod}%0A` +
+                            `*Total Tagihan:* Rp ${selectedPrice.toLocaleString('id-ID')}%0A%0A` +
+                            `Mohon dibantu cek dan diproses ya min!`;
+
+            window.open(`https://api.whatsapp.com/send?phone=${WHATSAPP_ADMIN}&text=${message}`, '_blank');
+        }
+    </script>
+</body>
+</html>
